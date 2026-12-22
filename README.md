@@ -22,9 +22,13 @@ My earlier internship focused on deployment. I helped migrate three Java and Spr
 
 Our team built a prototype that connects vehicle damage photos to a claims dashboard. I worked on the PyTorch image classifier and built a GraphQL feed backed by DynamoDB so users could filter claims by type, cost and ZIP code.
 
-### PullUp · Swift, UIKit, Firebase
+### PullUp · Swift, UIKit, MapKit, Firebase
 
-Is there a free hoop at the court right now? My team built an iOS app so players could check before heading out. I built the reporting flow, including camera capture, photo selection and preview, and most of the court details screen. Players can report how many hoops are available. Photos expire after three hours so yesterday’s empty court doesn’t look available today.
+Is there a free hoop at the court right now? My team built an iOS app so players could check before heading out.
+
+I built the **court reporting and camera features**. Players can report how many hoops are free, take or choose a photo, and preview it before posting. I linked photos in Firebase Storage to reports in Firestore.
+
+I also led development of the **court details screen**, which shows a map and the latest report. Photos disappear from that screen after three hours so players can tell when the visual information is stale.
 
 ### UT Saaya · React, Node.js, Mux, Firebase
 
