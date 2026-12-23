@@ -37,7 +37,7 @@ I later added a rehearsal planning pilot. Captains can change rooms and move the
 
 ## Coursework at UT Austin
 
-### [PullUp](https://github.com/anishrw/anishrw/blob/main/projects/pullup.md) · Swift, UIKit, MapKit, Firebase
+### [PullUp](https://github.com/anishrw/PullUp-iOS) · Swift, UIKit, MapKit, Firebase
 
 Is there a free hoop at the court right now? My team built an iOS app so players could check before heading out.
 
@@ -47,7 +47,7 @@ I also led development of the **court details screen**, which shows a map and th
 
 ### Other course projects
 
-Class restrictions require me to keep the source code private. If you’d like to see any of these projects, reach out on any of my socials and I’ll walk you through what I can share.
+Class restrictions require me to keep the source code for the projects below private. If you’d like to see any of these projects, reach out on any of my socials and I’ll walk you through what I can share.
 
 | Project | What I worked on |
 | --- | --- |
