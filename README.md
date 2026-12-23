@@ -58,6 +58,6 @@ Class restrictions require me to keep the source code private. If you’d like t
 | Data science · SDS 322E | Two reports covering statistical analysis and predictive modeling |
 | Java programming | Games, audio synthesis, graphics and file processing |
 
-### [PLTW Engineering](https://github.com/anishrw/anishrw/blob/main/projects/pltw.md) · 2020–2023
+## [PLTW Engineering](https://github.com/anishrw/anishrw/blob/main/projects/pltw.md) · 2020–2023
 
 At the Center for Career & Technical Education, I worked on team engineering projects that combined programming and mechanical design. If you’d like to see the work, reach out and I’ll share what class rules allow.
