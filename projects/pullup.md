@@ -14,4 +14,4 @@ I built the reporting flow, including the court status controls, camera and phot
 
 I also led development of the court details screen. It shows a map and recent conditions. Photos disappear from that screen after three hours to avoid presenting an older image as a current view of the court.
 
-We built PullUp together for CS 371L. If you’d like to see the app, reach out on any of my socials. The public version uses your own Firebase configuration.
+We built PullUp together for CS 371L. If you’d like to see the app, contact me at [anish.nishr@gmail.com](mailto:anish.nishr@gmail.com) or [linkedin.com/in/anishroy123](https://www.linkedin.com/in/anishroy123/). The public version uses your own Firebase configuration.
