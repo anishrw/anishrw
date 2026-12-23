@@ -6,7 +6,7 @@ I’m a computer science student at **UT Austin** graduating in **May 2027**. I�
 
 - **[Synapse](https://github.com/anishrw/anishrw/blob/main/projects/synapse.md)** · Code search and change impact analysis
 - **[AutoClaim AI](https://github.com/anishrw/AutoClaim-AI)** · Claims assessment prototype · public source
-- **[UT Saaya Studio](https://github.com/anishrw/anishrw/blob/main/projects/ut-saaya-studio.md)** · Audition review, formations and rehearsal planning
+- **[UT Saaya Studio](https://github.com/anishrw/ut-saaya-studio)** · Audition review, formations and rehearsal planning
 - **[PLTW Engineering](https://github.com/anishrw/anishrw/blob/main/projects/pltw.md)** · Mechanical design, programming and teamwork
 
 Curious about any project? Reach out on any of my socials, including [LinkedIn](https://www.linkedin.com/in/anishroy123/). I’m happy to talk through what I built and the decisions behind it.
@@ -29,7 +29,7 @@ Our team built a prototype that connects vehicle damage photos to a claims dashb
 
 <a id="ut-saaya--react-nodejs-mux-firebase"></a>
 
-### [UT Saaya Studio](https://github.com/anishrw/anishrw/blob/main/projects/ut-saaya-studio.md) · From auditions to rehearsal
+### [UT Saaya Studio](https://github.com/anishrw/ut-saaya-studio) · From auditions to rehearsal
 
 I built a video review tool for my dance team. Our 36 members used it for more than 200 uploads, and audition feedback took half as long. Weighted scoring helped us plan 18 formations.
 

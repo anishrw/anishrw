@@ -2,6 +2,8 @@
 
 # UT Saaya Studio
 
+[Browse the source and run the demo](https://github.com/anishrw/ut-saaya-studio)
+
 ## Audition and rehearsal video review
 
 **August–November 2024 · React, Node.js, Mux and Firebase Authentication**
@@ -32,4 +34,4 @@ I used Node.js and SQLite for the local pilot. The server checks roles and recor
 
 A local load test combined 36 concurrent synthetic 2 MiB uploads and downloads, 36 draft saves and 96 dashboard reads with 200 existing submissions and 600 reviews. Browser tests covered video playback, linked room changes and private feedback. These are local tests, not production traffic.
 
-The source repository is private. This page contains no team recordings or participant records.
+The public build uses fictional demo identities and synthetic video. Team recordings, records and Slack channel IDs stay private.
