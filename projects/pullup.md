@@ -12,4 +12,4 @@ I built the reporting flow, including the court status controls, camera and phot
 
 I also led development of the court details screen. It shows a map and recent conditions. Photos disappear from that screen after three hours to avoid presenting an older image as a current view of the court.
 
-The app was a team project. The source repository is private.
+We built PullUp together for CS 371L. If you’d like to see the app, reach out on any of my socials. The team repository is private.

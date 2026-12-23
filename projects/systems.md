@@ -6,4 +6,4 @@ My C coursework included priority scheduling and virtual memory in Pintos, a Uni
 
 These projects explored three related questions. How should the operating system choose a runnable thread? How can a shell coordinate processes? How can an allocator organize available blocks by size?
 
-I keep course solutions private and am happy to discuss the design decisions.
+Class restrictions require me to keep the source code private. If you’d like to see any of these projects, reach out on any of my socials and I’ll walk you through what I can share.

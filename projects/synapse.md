@@ -2,6 +2,8 @@
 
 # Synapse
 
+**August 2026 · State Farm Hackathon**
+
 A developer preparing a change needs to know which other services might be affected. I interviewed State Farm stakeholders to understand where that investigation slowed down, then built the Node.js search and dependency analyzer for our team’s coding assistant.
 
 ## How it worked
